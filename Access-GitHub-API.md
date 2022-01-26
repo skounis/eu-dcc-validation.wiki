@@ -1,1 +1,5 @@
 {TODO: Add instructions}
+
+
+## References
+* https://docs.github.com/en/rest/overview/resources-in-the-rest-api#rate-limiting
