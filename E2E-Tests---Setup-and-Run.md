@@ -63,7 +63,9 @@ npx cypress run --record --key 7d65b93d-1ff0-492a-99ef-db8532dc2935
 E2E Tests [are configured](https://github.com/skounis/eu-dcc-validation/blob/main/.github/workflows/e2e.yml) to run on any merge/commit into the `main` branch
 
 ### Cyperss.io GitHub Action
-* https://github.com/marketplace/actions/cypress-io
+
+* [Action](https://github.com/marketplace/actions/cypress-io)
+* [Projects Dashboard](https://dashboard.cypress.io/projects/uqe3dv)
 
 ### Examples
 - [Drastically Simplify Testing on CI with Cypress GitHub Action](https://www.cypress.io/blog/2019/11/20/drastically-simplify-your-testing-with-cypress-github-action/)
