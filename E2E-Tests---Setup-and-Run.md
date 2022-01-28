@@ -28,12 +28,26 @@ Edit `.bashrc` and add the line
 sudo /etc/init.d/dbus start &> /dev/null
 ```
 
-Grant root access to `dbus` without password
+Grant root access to `dbus` without password, but first set your favorite editor.
+```
+sudo update-alternatives --config editor
+sudo visudo -f /etc/sudoers.d/dbus
+```
 
+In the editor add the line
+```
+<your_username> ALL = (root) NOPASSWD: /etc/init.d/dbus
+```
 
-## Run the Test
+Configure the Inbound Rules in the Windows Defender Firewall and allow all the connections for MobaXTerm
+
 ### Open Cypress
-Open Cypress and Listen for connections/tests. 
+If everything is configured open Cypress by running 
+```
+./node_modules/.bin/cypress open
+```
+### Run the tests
+Open Cypress and Listen for connections/tests. (see above) 
 
 Run the tests
 ```
