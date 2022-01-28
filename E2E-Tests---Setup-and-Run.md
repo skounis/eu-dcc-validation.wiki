@@ -60,7 +60,7 @@ npx cypress run --record --key 7d65b93d-1ff0-492a-99ef-db8532dc2935
 ```
 
 ## Github Action
-E2E Tests [are configured](https://github.com/skounis/eu-dcc-validation/blob/main/.github/workflows/e2e.yml) to running on any merge/commit into the `main` branch
+E2E Tests [are configured](https://github.com/skounis/eu-dcc-validation/blob/main/.github/workflows/e2e.yml) to run on any merge/commit into the `main` branch
 ### Examples
 - [Drastically Simplify Testing on CI with Cypress GitHub Action](https://www.cypress.io/blog/2019/11/20/drastically-simplify-your-testing-with-cypress-github-action/)
 - [Automatically run Cypress tests on every code push with GitHub Action and Docker](https://medium.com/geekculture/automatically-run-cypress-tests-on-every-code-push-with-github-action-and-docker-f6f305632fc5)
